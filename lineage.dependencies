@@ -1,10 +1,12 @@
 [
   {
     "repository": "android_hardware_xiaomi",
-    "target_path": "hardware/xiaomi"
+    "target_path": "hardware/xiaomi",
+    "branch": "lineage-24.0"
   },
   {
-    "repository": "android_kernel_xiaomi_sm6125",
-    "target_path": "kernel/xiaomi/sm6125"
+    "repository": "FlopKernel-Series/flop_trinket-mi_kernel",
+    "target_path": "kernel/xiaomi/flop_ginkgo_kernel",
+    "branch": "floppy-unity"
   }
 ]

@@ -23,3 +23,8 @@ allow hal_camera_default vendor_xdsp_device:chr_file r_file_perms;
 allow hal_camera_default public_adsprpcd_file:file r_file_perms;
 
 get_prop(hal_camera_default, bootanim_system_prop)
+
+# The ginkgo camera HAL writes torch brightness through the PMIC LED sysfs node.
+# CameraService/SystemUI logs showed AVC denials for this HAL on both labels used by the node.
+allow hal_camera_default vendor_sysfs_graphics:file { getattr open write };
+allow hal_camera_default sysfs_leds:file { getattr open write };

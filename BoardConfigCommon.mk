@@ -63,8 +63,12 @@ BOARD_KERNEL_CMDLINE += cgroup.memory=nokmem,nosocket
 BOARD_KERNEL_CMDLINE += buildvariant=user
 BOARD_KERNEL_CMDLINE += androidboot.init_fatal_reboot_target=recovery
 
-TARGET_KERNEL_SOURCE := kernel/xiaomi/sm6125
+TARGET_KERNEL_SOURCE := kernel/xiaomi/flop_ginkgo_kernel
+# Match the Clang 23 toolchain used by Floppy Android 17 builds.
+TARGET_KERNEL_CLANG_VERSION := r614150
 TARGET_KERNEL_CONFIG := vendor/trinket-perf_defconfig vendor/xiaomi-trinket.config
+BOARD_PREBUILT_DTBIMAGE_DIR := $(COMMON_PATH)/prebuilt/dtb
+TARGET_KERNEL_ADDITIONAL_FLAGS += KBUILD_BUILD_USER=lianggii
 
 # Partitions
 BOARD_FLASH_BLOCK_SIZE := 262144 # (BOARD_KERNEL_PAGESIZE * 64)
