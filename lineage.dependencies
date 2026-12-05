@@ -5,8 +5,8 @@
     "branch": "lineage-24.0"
   },
   {
-    "repository": "FlopKernel-Series/flop_trinket-mi_kernel",
+    "repository": "lianggii/flop_trinket-mi_kernel",
     "target_path": "kernel/xiaomi/flop_ginkgo_kernel",
-    "branch": "floppy-unity"
+    "branch": "ginkgo-android17"
   }
 ]
